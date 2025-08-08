@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Enthusiast Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-100 font-sans">
+    <!-- Navigation -->
+    <nav class="bg-blue-900 text-white p-4 sticky top-0 z-10">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold">Car Enthusiast Hub</h1>
+            <ul class="flex space-x-6">
+                <li><a href="#home" class="hover:text-blue-300">Home</a></li>
+                <li><a href="#about" class="hover:text-blue-300">About</a></li>
+                <li><a href="#videos" class="hover:text-blue-300">Videos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-cover bg-center h-screen text-white flex items-center" style="background-image: url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1920')">
+        <div class="container mx-auto text-center">
+            <h2 class="text-5xl font-bold mb-4">Welcome to Car Enthusiast Hub</h2>
+            <p class="text-xl mb-6">Explore the world of cars with stunning visuals and exciting videos.</p>
+            <a href="#videos" class="bg-blue-600 text-white px-6 py-3 rounded-full hover:bg-blue-700">Watch Videos</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-8">About Us</h2>
+            <p class="text-lg max-w-2xl mx-auto">We're passionate about cars, from classic beauties to modern supercars. Our mission is to share the thrill of automotive excellence through curated content and videos. Join us to celebrate the art and engineering of automobiles!</p>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="videos" class="bg-gray-200 py-16">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-8">Video Gallery</h2>
+            <p class="text-center mb-8">Add your video embed codes below. You can upload your videos to YouTube or Vimeo and paste the iframe embed codes here.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Replace these placeholders with your video embed codes -->
+                <div class="aspect-w-16 aspect-h-9">
+                    <iframe width="1028" height="514" src="https://www.youtube.com/embed/JUaOFaI2UnY" title="I Tested 140 Years of Cars!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="aspect-w-16 aspect-h-9">
+                    <iframe width="914" height="514" src="https://www.youtube.com/embed/EFyjbzjNjt0" title="Cars Leaving a Car Meet!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="aspect-w-16 aspect-h-9">
+                    <iframe width="914" height="514" src="https://www.youtube.com/embed/mDsm_BWlDBs" title="Cars Leaving a Carmeet -  BEST OF FAILS, WINS, CRAZY MOMENTS, KARENS, CLOSE CALLS, POLICE &amp; MORE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white p-4">
+        <div class="container mx-auto text-center">
+            <p>&copy; 2025 Car Enthusiast Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
